@@ -1,0 +1,44 @@
+{
+  "tasks": [
+    {
+      "id": "1",
+      "name": "Thiết kế giao diện",
+      "status": "Đang Tiến Hành",
+      "startDate": "01/10/2025",
+      "dueDate": "10/10/2025",
+      "progress": "Đúng tiến độ",
+      "assignee": "AN",
+      "priority": "Trung bình"
+    },
+    {
+      "id": "2",
+      "name": "Phát triển backend",
+      "status": "Hoàn Thành",
+      "startDate": "02/10/2025",
+      "dueDate": "02/10/2025",
+      "progress": "Trễ hạn",
+      "assignee": "BA",
+      "priority": "Cao"
+    },
+    {
+      "id": "3",
+      "name": "Kiểm thử hệ thống",
+      "status": "To Do",
+      "startDate": "02/10/2025",
+      "dueDate": "05/10/2025",
+      "progress": "Có rủi ro",
+      "assignee": "DU",
+      "priority": "Thấp"
+    },
+    {
+      "id": "1759390897642",
+      "name": "Áá",
+      "status": "To Do",
+      "startDate": "03/10/2025",
+      "dueDate": "10/10/2025",
+      "progress": "Có rủi ro",
+      "assignee": "AN",
+      "priority": "Trung bình"
+    }
+  ]
+}
