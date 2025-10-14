@@ -1,0 +1,75 @@
+.custom-input::placeholder {
+  text-align: center;
+}
+
+.custom-input.ant-input::placeholder {
+  text-align: center;
+}
+
+.custom-input input::placeholder {
+  text-align: center;
+}
+
+.custom-link {
+  color: #1890ff;
+  text-decoration: none;
+  font: inherit;
+}
+
+.auth-text {
+  font: inherit;
+  color: inherit;
+  font-size: 16px;
+  font-weight: normal;
+}
+
+a {
+  text-decoration: none;
+}
+
+/*  Chỉ áp dụng cho bảng trong ProjectTable */
+.project-table .ant-table-thead > tr > th {
+  background-color: #000 !important;
+  color: #fff !important;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Nếu bạn chỉ muốn 3 cột cụ thể: ID, Tên Dự Án, Hành Động */
+.project-table .ant-table-thead > tr > th:nth-child(1),
+.project-table .ant-table-thead > tr > th:nth-child(2),
+.project-table .ant-table-thead > tr > th:nth-child(3) {
+  background-color: #000 !important;
+  color: #fff !important;
+  border-radius: 0 !important;
+}
+
+
+/* ====== Header Navigation ====== */
+.nav-links {
+  display: flex;
+  gap: 20px;
+  color: #bfbfbf; /* Màu chữ mặc định nhạt */
+  font-weight: 400;
+  font-size: 15px;
+}
+
+.nav-item {
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+/* Hover: chữ sáng hơn */
+.nav-item:hover {
+  color: #ffffff;
+}
+
+/* Khi đang active (đã click hoặc đang ở trang đó) */
+.nav-item.active {
+  color: #ffffff;
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+
+

@@ -1,44 +1,252 @@
 {
-  "tasks": [
+  "users": [
     {
       "id": "1",
-      "name": "Thiết kế giao diện",
-      "status": "Đang Tiến Hành",
-      "startDate": "01/10/2025",
-      "dueDate": "10/10/2025",
-      "progress": "Đúng tiến độ",
-      "assignee": "AN",
-      "priority": "Trung bình"
+      "fullName": "Huy Quang",
+      "email": "huy@gmail.com",
+      "password": "123123123",
+      "role": "member"
     },
     {
       "id": "2",
-      "name": "Phát triển backend",
-      "status": "Hoàn Thành",
-      "startDate": "02/10/2025",
-      "dueDate": "02/10/2025",
-      "progress": "Trễ hạn",
-      "assignee": "BA",
-      "priority": "Cao"
+      "fullName": "Admin",
+      "email": "admin@gmail.com",
+      "password": "123123123",
+      "role": "member"
+    }
+  ],
+  "projects": [
+    {
+      "id": "2",
+      "name": "Project for User 2",
+      "description": "",
+      "image": "",
+      "members": [
+        {
+          "userId": "2",
+          "role": "owner"
+        }
+      ]
     },
     {
-      "id": "3",
-      "name": "Kiểm thử hệ thống",
-      "status": "To Do",
-      "startDate": "02/10/2025",
-      "dueDate": "05/10/2025",
+      "name": "Quản lý web bán đồ ăn",
+      "description": "12312312312321",
+      "image": "blob:http://localhost:5174/936c6832-8837-46ed-9752-f0616b1e53b2",
+      "members": [
+        {
+          "userId": "1",
+          "role": "member"
+        }
+      ],
+      "id": "xWI91i6"
+    },
+    {
+      "name": "Quản lý web bán hàng",
+      "description": "Quản lý web bán hàng",
+      "image": "blob:http://localhost:5174/2e276c2f-f17b-4910-81ef-dda6618a96f6",
+      "members": [
+        {
+          "userId": "1",
+          "role": "member"
+        }
+      ],
+      "id": "Sfh7ujU"
+    },
+    {
+      "name": "Quản lý web nhà hàng",
+      "description": "21313213312123123",
+      "image": "",
+      "members": [
+        {
+          "userId": "1",
+          "role": "member"
+        }
+      ],
+      "id": "2uEIFA-"
+    },
+    {
+      "name": "Quản lý web bán quần áo",
+      "description": "Quản lý web bán quần áo",
+      "image": "",
+      "members": [
+        {
+          "userId": "1",
+          "role": "member"
+        }
+      ],
+      "id": "VOaFa-1"
+    },
+    {
+      "name": "xcvcxxcvvxc",
+      "description": "xcvxvcxcvcxvxcvxc",
+      "image": "",
+      "members": [
+        {
+          "userId": "1",
+          "role": "member"
+        }
+      ],
+      "id": "_Z3ocoR"
+    },
+    {
+      "name": "xcvxcvxcvxcv",
+      "description": "xcvxcxcxcvxcvxcv",
+      "image": "",
+      "members": [
+        {
+          "userId": "1",
+          "role": "member"
+        }
+      ],
+      "id": "7ZuIgZ3"
+    },
+    {
+      "name": "vbnvbnbvbvnbvn",
+      "description": "vbnbvvnbvbnvbnvb",
+      "image": "",
+      "members": [
+        {
+          "userId": "1",
+          "role": "member"
+        }
+      ],
+      "id": "YUBCqBZ"
+    },
+    {
+      "name": "12312213123",
+      "description": "132123132132123213213",
+      "image": "",
+      "members": [
+        {
+          "userId": "1",
+          "role": "member"
+        }
+      ],
+      "id": "x0s-6v9"
+    },
+    {
+      "name": "35634544435",
+      "description": "4543434334534",
+      "image": "",
+      "members": [
+        {
+          "userId": "1",
+          "role": "member"
+        }
+      ],
+      "id": "FtmWneY"
+    }
+  ],
+  "tasks": [
+    {
+      "name": "Giao diện",
+      "status": "Đang Tiến Hành",
+      "startDate": "01/10/2025",
+      "dueDate": "01/10/2025",
       "progress": "Có rủi ro",
-      "assignee": "DU",
-      "priority": "Thấp"
+      "assignee": "2",
+      "priority": "Trung bình",
+      "projectId": "",
+      "id": "1"
     },
     {
-      "id": "1759390897642",
-      "name": "Áá",
-      "status": "To Do",
-      "startDate": "03/10/2025",
+      "id": "583c",
+      "name": "Giao diện",
+      "status": "Đang Tiến Hành",
+      "startDate": "01/10/2025",
       "dueDate": "10/10/2025",
       "progress": "Có rủi ro",
-      "assignee": "AN",
-      "priority": "Trung bình"
+      "assignee": "2",
+      "priority": "Thấp",
+      "projectId": "xWI91i6"
+    },
+    {
+      "id": "3c3d",
+      "name": "Frontend",
+      "status": "Hoàn Thành",
+      "startDate": "02/10/2025",
+      "dueDate": "10/10/2025",
+      "progress": "Đúng tiến độ",
+      "assignee": "1",
+      "priority": "Trung bình",
+      "projectId": "xWI91i6"
+    },
+    {
+      "id": "4a47",
+      "name": "Giao diện",
+      "status": "Đang Tiến Hành",
+      "startDate": "01/10/2025",
+      "dueDate": "10/10/2025",
+      "progress": "Có rủi ro",
+      "assignee": "1",
+      "priority": "Trung bình",
+      "projectId": "2"
+    },
+    {
+      "id": "aadb",
+      "name": "Backend",
+      "status": "Đang Tiến Hành",
+      "startDate": "01/10/2025",
+      "dueDate": "09/10/2025",
+      "priority": "Trung bình",
+      "progress": "Đúng tiến độ",
+      "assignee": "2",
+      "projectId": ""
+    },
+    {
+      "id": "617b",
+      "name": "Soạn thảo đề cương dự án",
+      "status": "Hoàn Thành",
+      "startDate": "13/10/2025",
+      "dueDate": "23/10/2025",
+      "priority": "Trung bình",
+      "progress": "Đúng tiến độ",
+      "assignee": "1",
+      "projectId": ""
+    },
+    {
+      "id": "260e",
+      "name": "Soạn thảo đề cương dự án",
+      "status": "To Do",
+      "startDate": "13/10/2025",
+      "dueDate": "16/10/2025",
+      "priority": "Thấp",
+      "progress": "Đúng tiến độ",
+      "assignee": "1",
+      "projectId": "xWI91i6"
+    },
+    {
+      "id": "649a",
+      "name": "Soạn thảo đề cương dự án",
+      "status": "Đang Tiến Hành",
+      "startDate": "14/10/2025",
+      "dueDate": "23/10/2025",
+      "priority": "Thấp",
+      "progress": "Có rủi ro",
+      "assignee": "1",
+      "projectId": ""
+    },
+    {
+      "id": "73e8",
+      "name": "Soạn thảo đề cương dự án",
+      "status": "To Do",
+      "startDate": "31/10/2025",
+      "dueDate": "07/11/2025",
+      "priority": "Trung bình",
+      "progress": "Đúng tiến độ",
+      "assignee": "2",
+      "projectId": ""
+    },
+    {
+      "id": "4074",
+      "name": "Cập nhật giao diện",
+      "status": "Đang Tiến Hành",
+      "startDate": "03/12/2025",
+      "dueDate": "24/12/2025",
+      "priority": "Trung bình",
+      "progress": "Có rủi ro",
+      "assignee": "2",
+      "projectId": "xWI91i6"
     }
   ]
 }

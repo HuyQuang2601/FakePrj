@@ -1,12 +1,16 @@
-// src/pages/RegisterPage.tsx
-import RegisterForm from '../../client/src/conponents/forms/RegisterForm';
-import ProjectManagementLayout from '../../client/src/conponents/layouts/ProjectManagementLayout';
-import ProjectManagementPage from './conponents/layouts/ProjectManagementPage';
+// src/App.tsx
+import React from 'react';
+import AppRoutes from './routes'; 
+import { Provider } from 'react-redux'; 
+import { store } from './redux/store'; 
+import './index.css'; 
 
-const RegisterPage: React.FC = () => (
-  <ProjectManagementLayout>
-    <ProjectManagementPage/>
-  </ProjectManagementLayout>
-);
+const App: React.FC = () => {
+  return (
+    <Provider store={store}> 
+      <AppRoutes /> 
+    </Provider>
+  );
+};
 
-export default RegisterPage;
+export default App;
